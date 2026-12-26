@@ -3,70 +3,116 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>خضر الغندور | مصور فوتوغرافي محترف</title>
-    <!-- خطوط عربية فخمة -->
+    <title>خضر الغندور | مصور فوتوغرافي وصانع محتوى</title>
     <link href="https://googleapis.com" rel="stylesheet">
-    <!-- مكتبة الأيقونات -->
     <link rel="stylesheet" href="https://cloudflare.com">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- هالة إضاءة تتبع الماوس -->
     <div class="cursor-glow" id="cursorGlow"></div>
 
-    <!-- الشريط العلوي -->
     <nav class="navbar">
         <div class="logo">خضر <span>الغندور</span></div>
         <ul class="nav-links">
             <li><a href="#home">الرئيسية</a></li>
-            <li><a href="#about">مسيرتي</a></li>
+            <li><a href="#portfolio">أعمالي</a></li>
             <li><a href="#services">خدماتي</a></li>
+            <li><a href="#packages">الباقات</a></li>
             <li><a href="#contact">تواصل معي</a></li>
         </ul>
-        <button class="book-nav-btn" onclick="openBooking()">احجز جلستك</button>
+        <button class="book-nav-btn" onclick="openBooking('جلسة تصوير خاصة')">احجز جلستك</button>
     </nav>
 
-    <!-- الواجهة الرئيسية -->
     <header id="home" class="hero">
         <div class="hero-content">
             <div class="camera-badge"><i class="fa-solid fa-camera-retro"></i> عدسة توثق اللحظة بفخامة</div>
-            <h1>خضر أشرف <span>الغندور</span></h1>
+            <h1>خضر <span>الغندور</span></h1>
             <h2 class="typing-container">مصور فوتوغرافي <span id="typingText"></span></h2>
-            <p>أحول اللحظات العابرة إلى لوحات فنية خالدة. خبرة ميدانية في توثيق أرقى الفعاليات والمشاريع بين مصر، الإمارات، وسلطنة عُمان.</p>
+            <p>أحول اللحظات العابرة إلى لوحات فنية خالدة. خبرة ميدانية في توثيق أرقى الفعاليات والمشاريع في الوطن العربي والخليج.</p>
             
             <div class="hero-buttons">
-                <button onclick="openBooking()" class="btn gold-btn">
+                <button onclick="openBooking('جلسة تصوير خاصة')" class="btn gold-btn">
                     <i class="fa-solid fa-calendar-check"></i> احجز جلسة تصوير
                 </button>
-                <a href="https://instagram.com" target="_blank" class="btn outline-btn">
-                    <i class="fa-brands fa-instagram"></i> شاهد أعمالي
+                <a href="#portfolio" class="btn outline-btn">
+                    <i class="fa-solid fa-photo-film"></i> شاهد الصور والفيديوهات
                 </a>
             </div>
 
-            <!-- شريط الدول والخبرة -->
             <div class="locations-bar">
                 <div class="loc-item"><i class="fa-solid fa-location-dot"></i> مصر</div>
                 <div class="divider">•</div>
-                <div class="loc-item"><i class="fa-solid fa-location-dot"></i> الإمارات</div>
+                <div class="loc-item"><i class="fa-solid fa-location-dot"></i> عُمان</div>
                 <div class="divider">•</div>
-                <div class="loc-item"><i class="fa-solid fa-location-dot"></i> سلطنة عُمان</div>
+                <div class="loc-item"><i class="fa-solid fa-location-dot"></i> البحرين</div>
+                <div class="divider">•</div>
+                <div class="loc-item"><i class="fa-solid fa-location-dot"></i> قطر</div>
+                <div class="divider">•</div>
+                <div class="loc-item"><i class="fa-solid fa-location-dot"></i> السعودية</div>
+                <div class="divider">•</div>
+                <div class="loc-item"><i class="fa-solid fa-location-dot"></i> الإمارات</div>
             </div>
         </div>
     </header>
 
-    <!-- قسم نبذة عني -->
     <section id="about" class="about">
         <div class="glass-card about-container">
             <div class="section-header">
                 <span class="sub-title">من أنا</span>
                 <h2>رؤية فنية تتجاوز حدود العدسة</h2>
             </div>
-            <p>أنا <strong>خضر الغندور</strong>، مصور فوتوغرافي أؤمن بأن كل صورة تحكي قصة لا تُنسى. خلال رحلتي المهنية وتنقلي بين <strong>مصر، الإمارات، وعُمان</strong>، اكتسبت رؤية بصرية متنوعة تمزج بين عراقة التفاصيل وحداثة الإخراج الفني، لأقدم لعملائي صوراً تنبض بالحياة وتليق بطموحاتهم.</p>
+            <p>أنا <strong>خضر الغندور</strong>، مصور فوتوغرافي وصانع محتوى بصري. خلال مسيرتي المهنية وتنقلي بين <strong>مصر، عُمان، البحرين، قطر، السعودية، والإمارات</strong>، اكتسبت رؤية فنية متنوعة تمزج بين عراقة التفاصيل وحداثة الإخراج السينمائي، لأقدم لعملائي صوراً وفيديوهات تنبض بالحياة.</p>
         </div>
     </section>
 
-    <!-- قسم الخدمات -->
+    <section id="portfolio" class="portfolio">
+        <div class="section-header">
+            <span class="sub-title">معرض الأعمال</span>
+            <h2>لقطات وفيديوهات من عدستي</h2>
+        </div>
+
+        <div class="filter-btns">
+            <button class="filter-btn active" onclick="filterWork('all', this)">الكل</button>
+            <button class="filter-btn" onclick="filterWork('photo', this)">صور فوتوغرافية</button>
+            <button class="filter-btn" onclick="filterWork('video', this)">فيديوهات وريلز</button>
+        </div>
+
+        <div class="portfolio-grid">
+            <div class="work-item photo" onclick="openLightbox('image', 'photo1.jpg')">
+                <img src="photo1.jpg" alt="أعمال خضر الغندور 1">
+                <div class="work-overlay"><i class="fa-solid fa-expand"></i><h4>توثيق مناسبات</h4></div>
+            </div>
+
+            <div class="work-item video" onclick="openLightbox('video', 'video1.mp4')">
+                <video src="video1.mp4" muted playsinline></video>
+                <div class="play-badge"><i class="fa-solid fa-play"></i></div>
+                <div class="work-overlay"><i class="fa-solid fa-film"></i><h4>فيديو سينمائي</h4></div>
+            </div>
+
+            <div class="work-item photo" onclick="openLightbox('image', 'photo2.jpg')">
+                <img src="photo2.jpg" alt="أعمال خضر الغندور 2">
+                <div class="work-overlay"><i class="fa-solid fa-expand"></i><h4>جلسة بورتريه</h4></div>
+            </div>
+
+            <div class="work-item video" onclick="openLightbox('video', 'video2.mp4')">
+                <video src="video2.mp4" muted playsinline></video>
+                <div class="play-badge"><i class="fa-solid fa-play"></i></div>
+                <div class="work-overlay"><i class="fa-solid fa-film"></i><h4>تغطية فعاليات</h4></div>
+            </div>
+
+            <div class="work-item photo" onclick="openLightbox('image', 'photo3.jpg')">
+                <img src="photo3.jpg" alt="أعمال خضر الغندور 3">
+                <div class="work-overlay"><i class="fa-solid fa-expand"></i><h4>تصوير تجاري</h4></div>
+            </div>
+
+            <div class="work-item video" onclick="openLightbox('video', 'video3.mp4')">
+                <video src="video3.mp4" muted playsinline></video>
+                <div class="play-badge"><i class="fa-solid fa-play"></i></div>
+                <div class="work-overlay"><i class="fa-solid fa-film"></i><h4>إخراج ريلز</h4></div>
+            </div>
+        </div>
+    </section>
     <section id="services" class="services">
         <div class="section-header">
             <span class="sub-title">تخصصاتي</span>
@@ -74,7 +120,7 @@
         </div>
         <div class="services-grid">
             <div class="glass-card service-card">
-                <div class="s-icon"><i class="fa-solid fa-rings-wedding"></i></div>
+                <div class="s-icon"><i class="fa-solid fa-heart"></i></div>
                 <h3>تصوير الأعراس والمناسبات</h3>
                 <p>توثيق أجمل لحظات العمر بزوايا سينمائية وإضاءة ساحرة تحفظ مشاعر اليوم بكل تفاصيله.</p>
             </div>
@@ -84,9 +130,9 @@
                 <p>إبراز الشخصية والهوية بأسلوب عصري راقٍ يناسب الأفراد، المشاهير، والعلامات التجارية.</p>
             </div>
             <div class="glass-card service-card">
-                <div class="s-icon"><i class="fa-solid fa-box-open"></i></div>
-                <h3>التصوير التجاري والمنتجات</h3>
-                <p>إخراج بصري احترافي للمنتجات والمطاعم والشركات يرفع من قيمة علامتك ويجذب العملاء.</p>
+                <div class="s-icon"><i class="fa-solid fa-video"></i></div>
+                <h3>تصوير ومونتاج الفيديو</h3>
+                <p>إنتاج فيديوهات ترويجية وريلز احترافية بأعلى دقة وأحدث معدات التصوير.</p>
             </div>
             <div class="glass-card service-card">
                 <div class="s-icon"><i class="fa-solid fa-building-columns"></i></div>
@@ -96,39 +142,89 @@
         </div>
     </section>
 
-    <!-- قسم التواصل -->
+    <section id="packages" class="packages">
+        <div class="section-header">
+            <span class="sub-title">باقات العمل</span>
+            <h2>اختر الباقة المناسبة لمشروعك</h2>
+        </div>
+        <div class="packages-grid">
+            <div class="glass-card pkg-card">
+                <h3>الباقة الفضية</h3>
+                <p class="pkg-desc">مثالية لجلسات البورتريه السريعة</p>
+                <ul class="pkg-features">
+                    <li><i class="fa-solid fa-check"></i> تصوير لمدة ساعتين</li>
+                    <li><i class="fa-solid fa-check"></i> 20 صورة معدلة باحترافية</li>
+                    <li><i class="fa-solid fa-check"></i> تسليم سريع خلال 48 ساعة</li>
+                </ul>
+                <button onclick="openBooking('الباقة الفضية')" class="btn outline-btn full-btn">اطلب الباقة</button>
+            </div>
+
+            <div class="glass-card pkg-card featured-pkg">
+                <div class="popular-tag">الأكثر طلباً</div>
+                <h3>الباقة الملكية VIP</h3>
+                <p class="pkg-desc">تغطية شاملة للأعراس والفعاليات الكبرى</p>
+                <ul class="pkg-features">
+                    <li><i class="fa-solid fa-check"></i> تغطية كاملة طوال اليوم</li>
+                    <li><i class="fa-solid fa-check"></i> عدد مفتوح من الصور المعدلة</li>
+                    <li><i class="fa-solid fa-check"></i> فيديو سينمائي + ريلز للسوشيال</li>
+                </ul>
+                <button onclick="openBooking('الباقة الملكية VIP')" class="btn gold-btn full-btn">اطلب الباقة الآن</button>
+            </div>
+
+            <div class="glass-card pkg-card">
+                <h3>باقة الشركات والمنتجات</h3>
+                <p class="pkg-desc">للعلامات التجارية والمطاعم</p>
+                <ul class="pkg-features">
+                    <li><i class="fa-solid fa-check"></i> تصوير منتجات بإضاءة استوديو</li>
+                    <li><i class="fa-solid fa-check"></i> 3 فيديوهات ريلز إعلانية</li>
+                    <li><i class="fa-solid fa-check"></i> حقوق استخدام تجاري كاملة</li>
+                </ul>
+                <button onclick="openBooking('باقة الشركات والمنتجات')" class="btn outline-btn full-btn">اطلب الباقة</button>
+            </div>
+        </div>
+    </section>
+
     <footer id="contact">
         <div class="footer-content">
-            <h2>جاهز لتوثيق لحظتك القادمة؟</h2>
-            <p>تواصل معي مباشرة عبر منصات التواصل أو احجز موعدك الآن</p>
+            <h2>تواصل مع خضر الغندور مباشرة</h2>
+            <p>اختر وسيلة التواصل المناسبة لك في مصر أو الخليج</p>
             
             <div class="social-grid">
-                <a href="https://wa.me" target="_blank" class="social-box whatsapp">
+                <a href="#" onclick="openSocial('wa_eg'); return false;" class="social-box">
                     <i class="fa-brands fa-whatsapp"></i>
-                    <span>واتساب مباشر</span>
+                    <span>واتساب مصر (01002237492)</span>
                 </a>
-                <a href="https://instagram.com" target="_blank" class="social-box instagram">
+                <a href="#" onclick="openSocial('wa_ae'); return false;" class="social-box">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span>واتساب الإمارات (0566740328)</span>
+                </a>
+                <a href="#" onclick="openSocial('ig'); return false;" class="social-box">
                     <i class="fa-brands fa-instagram"></i>
-                    <span>إنستجرام</span>
+                    <span>إنستجرام (@khdrlgndwr)</span>
                 </a>
-                <a href="https://facebook.com" target="_blank" class="social-box facebook">
+                <a href="#" onclick="openSocial('fb'); return false;" class="social-box">
                     <i class="fa-brands fa-facebook-f"></i>
-                    <span>فيسبوك</span>
+                    <span>فيسبوك (khedre.elandour)</span>
                 </a>
             </div>
 
             <div class="copyright">
-                جميع الحقوق محفوظة &copy; 2027 | <span>خضر أشرف الغندور</span>
+                جميع الحقوق محفوظة &copy; 2027 | <span>خضر الغندور</span>
             </div>
         </div>
     </footer>
 
-    <!-- زر الواتساب العائم -->
-    <a href="https://wa.me" target="_blank" class="floating-wa" title="تواصل واتساب">
+    <a href="#" onclick="openSocial('wa_eg'); return false;" class="floating-wa" title="تواصل واتساب">
         <i class="fa-brands fa-whatsapp"></i>
     </a>
 
-    <!-- نافذة الحجز السريع -->
+    <div class="modal-overlay" id="lightboxModal" onclick="closeLightbox()">
+        <div class="lightbox-content" onclick="event.stopPropagation()">
+            <span class="close-modal" onclick="closeLightbox()">&times;</span>
+            <div id="lightboxBody"></div>
+        </div>
+    </div>
+
     <div class="modal-overlay" id="bookingModal">
         <div class="modal-box">
             <span class="close-modal" onclick="closeBooking()">&times;</span>
@@ -136,15 +232,24 @@
             <p>اختر تفاصيل جلستك وسيتم تحويلك لواتساب مباشرة</p>
             <input type="text" id="clientName" placeholder="الاسم الكريم..." required>
             <select id="sessionType">
+                <option value="جلسة تصوير خاصة">جلسة تصوير خاصة</option>
+                <option value="الباقة الفضية">الباقة الفضية</option>
+                <option value="الباقة الملكية VIP">الباقة الملكية VIP</option>
+                <option value="باقة الشركات والمنتجات">باقة الشركات والمنتجات</option>
                 <option value="تصوير أعراس ومناسبات">تصوير أعراس ومناسبات</option>
-                <option value="جلسة بورتريه خاصة">جلسة بورتريه خاصة</option>
-                <option value="تصوير منتجات / تجاري">تصوير منتجات / تجاري</option>
-                <option value="تغطية فعالية / مؤتمر">تغطية فعالية / مؤتمر</option>
+                <option value="تصوير فيديو وريلز">تصوير فيديو وريلز</option>
             </select>
             <select id="clientCountry">
-                <option value="مصر">الموقع: مصر</option>
-                <option value="الإمارات">الموقع: الإمارات</option>
-                <option value="سلطنة عُمان">الموقع: سلطنة عُمان</option>
+                <option value="مصر">الدولة: مصر</option>
+                <option value="الإمارات">الدولة: الإمارات</option>
+                <option value="سلطنة عُمان">الدولة: سلطنة عُمان</option>
+                <option value="السعودية">الدولة: السعودية</option>
+                <option value="قطر">الدولة: قطر</option>
+                <option value="البحرين">الدولة: البحرين</option>
+            </select>
+            <select id="waNumber">
+                <option value="201002237492">إرسال إلى رقم مصر (+20)</option>
+                <option value="971566740328">إرسال إلى رقم الإمارات (+971)</option>
             </select>
             <button onclick="sendToWhatsApp()" class="btn gold-btn full-btn">
                 <i class="fa-brands fa-whatsapp"></i> إرسال طلب الحجز
@@ -152,44 +257,6 @@
         </div>
     </div>
 
-    <script>
-        // تأثير الكتابة المتحركة
-        const words = ["محترف", "بلمسة سينمائية", "خبرة دولية", "مبدع"];
-        let i = 0, j = 0, currentWord = "", isDeleting = false;
-        function type() {
-            currentWord = words[i];
-            document.getElementById("typingText").textContent = currentWord.substring(0, j);
-            if (!isDeleting && j < currentWord.length) {
-                j++; setTimeout(type, 120);
-            } else if (isDeleting && j > 0) {
-                j--; setTimeout(type, 60);
-            } else {
-                isDeleting = !isDeleting;
-                if (!isDeleting) i = (i + 1) % words.length;
-                setTimeout(type, 1000);
-            }
-        }
-        type();
-
-        // إضاءة تتبع الماوس
-        document.addEventListener("mousemove", (e) => {
-            const glow = document.getElementById("cursorGlow");
-            glow.style.left = e.clientX + "px";
-            glow.style.top = e.clientY + "px";
-        });
-
-        // التحكم بنافذة الحجز
-        function openBooking() { document.getElementById("bookingModal").style.display = "flex"; }
-        function closeBooking() { document.getElementById("bookingModal").style.display = "none"; }
-        
-        function sendToWhatsApp() {
-            const name = document.getElementById("clientName").value || "عميل جديد";
-            const type = document.getElementById("sessionType").value;
-            const country = document.getElementById("clientCountry").value;
-            const msg = `أهلاً أستاذ خضر، أنا ${name}. أرغب في الاستفسار وحجز (${type}) في (${country}).`;
-            window.open(`https://wa.me{encodeURIComponent(msg)}`, "_blank");
-            closeBooking();
-        }
-    </script>
+    <script src="script.js"></script>
 </body>
 </html>
