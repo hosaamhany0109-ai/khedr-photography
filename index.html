@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خضر الغندور | مصور فوتوغرافي محترف</title>
+    <!-- خطوط عربية فخمة -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <!-- مكتبة الأيقونات -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- هالة إضاءة تتبع الماوس -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- الشريط العلوي -->
+    <nav class="navbar">
+        <div class="logo">خضر <span>الغندور</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#about">مسيرتي</a></li>
+            <li><a href="#services">خدماتي</a></li>
+            <li><a href="#contact">تواصل معي</a></li>
+        </ul>
+        <button class="book-nav-btn" onclick="openBooking()">احجز جلستك</button>
+    </nav>
+
+    <!-- الواجهة الرئيسية -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <div class="camera-badge"><i class="fa-solid fa-camera-retro"></i> عدسة توثق اللحظة بفخامة</div>
+            <h1>خضر أشرف <span>الغندور</span></h1>
+            <h2 class="typing-container">مصور فوتوغرافي <span id="typingText"></span></h2>
+            <p>أحول اللحظات العابرة إلى لوحات فنية خالدة. خبرة ميدانية في توثيق أرقى الفعاليات والمشاريع بين مصر، الإمارات، وسلطنة عُمان.</p>
+            
+            <div class="hero-buttons">
+                <button onclick="openBooking()" class="btn gold-btn">
+                    <i class="fa-solid fa-calendar-check"></i> احجز جلسة تصوير
+                </button>
+                <a href="https://instagram.com" target="_blank" class="btn outline-btn">
+                    <i class="fa-brands fa-instagram"></i> شاهد أعمالي
+                </a>
+            </div>
+
+            <!-- شريط الدول والخبرة -->
+            <div class="locations-bar">
+                <div class="loc-item"><i class="fa-solid fa-location-dot"></i> مصر</div>
+                <div class="divider">•</div>
+                <div class="loc-item"><i class="fa-solid fa-location-dot"></i> الإمارات</div>
+                <div class="divider">•</div>
+                <div class="loc-item"><i class="fa-solid fa-location-dot"></i> سلطنة عُمان</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- قسم نبذة عني -->
+    <section id="about" class="about">
+        <div class="glass-card about-container">
+            <div class="section-header">
+                <span class="sub-title">من أنا</span>
+                <h2>رؤية فنية تتجاوز حدود العدسة</h2>
+            </div>
+            <p>أنا <strong>خضر الغندور</strong>، مصور فوتوغرافي أؤمن بأن كل صورة تحكي قصة لا تُنسى. خلال رحلتي المهنية وتنقلي بين <strong>مصر، الإمارات، وعُمان</strong>، اكتسبت رؤية بصرية متنوعة تمزج بين عراقة التفاصيل وحداثة الإخراج الفني، لأقدم لعملائي صوراً تنبض بالحياة وتليق بطموحاتهم.</p>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات -->
+    <section id="services" class="services">
+        <div class="section-header">
+            <span class="sub-title">تخصصاتي</span>
+            <h2>خدمات التصوير الاحترافي</h2>
+        </div>
+        <div class="services-grid">
+            <div class="glass-card service-card">
+                <div class="s-icon"><i class="fa-solid fa-rings-wedding"></i></div>
+                <h3>تصوير الأعراس والمناسبات</h3>
+                <p>توثيق أجمل لحظات العمر بزوايا سينمائية وإضاءة ساحرة تحفظ مشاعر اليوم بكل تفاصيله.</p>
+            </div>
+            <div class="glass-card service-card">
+                <div class="s-icon"><i class="fa-solid fa-user-tie"></i></div>
+                <h3>جلسات البورتريه والأزياء</h3>
+                <p>إبراز الشخصية والهوية بأسلوب عصري راقٍ يناسب الأفراد، المشاهير، والعلامات التجارية.</p>
+            </div>
+            <div class="glass-card service-card">
+                <div class="s-icon"><i class="fa-solid fa-box-open"></i></div>
+                <h3>التصوير التجاري والمنتجات</h3>
+                <p>إخراج بصري احترافي للمنتجات والمطاعم والشركات يرفع من قيمة علامتك ويجذب العملاء.</p>
+            </div>
+            <div class="glass-card service-card">
+                <div class="s-icon"><i class="fa-solid fa-building-columns"></i></div>
+                <h3>تغطية الفعاليات والمؤتمرات</h3>
+                <p>تغطية شاملة وسريعة للمؤتمرات والمعارض الكبرى بمعايير دولية وجودة فائقة.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التواصل -->
+    <footer id="contact">
+        <div class="footer-content">
+            <h2>جاهز لتوثيق لحظتك القادمة؟</h2>
+            <p>تواصل معي مباشرة عبر منصات التواصل أو احجز موعدك الآن</p>
+            
+            <div class="social-grid">
+                <a href="https://wa.me" target="_blank" class="social-box whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span>واتساب مباشر</span>
+                </a>
+                <a href="https://instagram.com" target="_blank" class="social-box instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                    <span>إنستجرام</span>
+                </a>
+                <a href="https://facebook.com" target="_blank" class="social-box facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <span>فيسبوك</span>
+                </a>
+            </div>
+
+            <div class="copyright">
+                جميع الحقوق محفوظة &copy; 2027 | <span>خضر أشرف الغندور</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- زر الواتساب العائم -->
+    <a href="https://wa.me" target="_blank" class="floating-wa" title="تواصل واتساب">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- نافذة الحجز السريع -->
+    <div class="modal-overlay" id="bookingModal">
+        <div class="modal-box">
+            <span class="close-modal" onclick="closeBooking()">&times;</span>
+            <h3>حجز جلسة تصوير</h3>
+            <p>اختر تفاصيل جلستك وسيتم تحويلك لواتساب مباشرة</p>
+            <input type="text" id="clientName" placeholder="الاسم الكريم..." required>
+            <select id="sessionType">
+                <option value="تصوير أعراس ومناسبات">تصوير أعراس ومناسبات</option>
+                <option value="جلسة بورتريه خاصة">جلسة بورتريه خاصة</option>
+                <option value="تصوير منتجات / تجاري">تصوير منتجات / تجاري</option>
+                <option value="تغطية فعالية / مؤتمر">تغطية فعالية / مؤتمر</option>
+            </select>
+            <select id="clientCountry">
+                <option value="مصر">الموقع: مصر</option>
+                <option value="الإمارات">الموقع: الإمارات</option>
+                <option value="سلطنة عُمان">الموقع: سلطنة عُمان</option>
+            </select>
+            <button onclick="sendToWhatsApp()" class="btn gold-btn full-btn">
+                <i class="fa-brands fa-whatsapp"></i> إرسال طلب الحجز
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // تأثير الكتابة المتحركة
+        const words = ["محترف", "بلمسة سينمائية", "خبرة دولية", "مبدع"];
+        let i = 0, j = 0, currentWord = "", isDeleting = false;
+        function type() {
+            currentWord = words[i];
+            document.getElementById("typingText").textContent = currentWord.substring(0, j);
+            if (!isDeleting && j < currentWord.length) {
+                j++; setTimeout(type, 120);
+            } else if (isDeleting && j > 0) {
+                j--; setTimeout(type, 60);
+            } else {
+                isDeleting = !isDeleting;
+                if (!isDeleting) i = (i + 1) % words.length;
+                setTimeout(type, 1000);
+            }
+        }
+        type();
+
+        // إضاءة تتبع الماوس
+        document.addEventListener("mousemove", (e) => {
+            const glow = document.getElementById("cursorGlow");
+            glow.style.left = e.clientX + "px";
+            glow.style.top = e.clientY + "px";
+        });
+
+        // التحكم بنافذة الحجز
+        function openBooking() { document.getElementById("bookingModal").style.display = "flex"; }
+        function closeBooking() { document.getElementById("bookingModal").style.display = "none"; }
+        
+        function sendToWhatsApp() {
+            const name = document.getElementById("clientName").value || "عميل جديد";
+            const type = document.getElementById("sessionType").value;
+            const country = document.getElementById("clientCountry").value;
+            const msg = `أهلاً أستاذ خضر، أنا ${name}. أرغب في الاستفسار وحجز (${type}) في (${country}).`;
+            window.open(`https://wa.me{encodeURIComponent(msg)}`, "_blank");
+            closeBooking();
+        }
+    </script>
+</body>
+</html>
